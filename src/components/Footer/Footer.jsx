@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { FaGithub, FaLinkedin, FaInstagram, FaTiktok, FaFacebook, FaDiscord, FaEnvelope } from 'react-icons/fa';
+import { FaInstagram, FaTiktok, FaFacebook, FaDiscord, FaEnvelope, FaYoutube } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 //import { useTheme } from '../../styles/theme'; // Fixed relative path
 import { useLanguage } from '../../styles/LanguageContext'; // Fixed relative path
@@ -21,51 +21,45 @@ const Footer = () => {
 
   const socialLinks = [
     { 
-      name: 'GitHub', 
-      icon: <FaGithub />, 
-      url: 'https://github.com/raslen11',
-      ariaLabel: 'Visit GitHub profile'
-    },
-    { 
-      name: 'LinkedIn', 
-      icon: <FaLinkedin />, 
-      url: 'https://linkedin.com/in/raslen11',
-      ariaLabel: 'Visit LinkedIn profile'
-    },
-    { 
-      name: 'X', 
-      icon: <FaXTwitter />, 
-      url: 'https://twitter.com/raslen11',
-      ariaLabel: 'Visit X (Twitter) profile'
+      name: 'Facebook', 
+      icon: <FaFacebook />, 
+      url: 'https://facebook.com/habib.belkhiria.3',
+      ariaLabel: 'Visit Facebook profile'
     },
     { 
       name: 'Instagram', 
       icon: <FaInstagram />, 
-      url: 'https://instagram.com/raslen11',
+      url: 'https://instagram.com/bendhieb_habib/',
       ariaLabel: 'Visit Instagram profile'
     },
     { 
       name: 'TikTok', 
       icon: <FaTiktok />, 
-      url: 'https://tiktok.com/@raslen11',
+      url: 'https://tiktok.com/@7h.stive',
       ariaLabel: 'Visit TikTok profile'
     },
     { 
-      name: 'Facebook', 
-      icon: <FaFacebook />, 
-      url: 'https://facebook.com/raslen11',
-      ariaLabel: 'Visit Facebook profile'
+      name: 'YouTube', 
+      icon: <FaYoutube />, 
+      url: 'https://facebook.com/habib.belkhiria.3',
+      ariaLabel: 'Visit Youtube profile'
+    },
+    { 
+      name: 'X', 
+      icon: <FaXTwitter />, 
+      url: 'https://twitter.com/stive206',
+      ariaLabel: 'Visit X (Twitter) profile'
     },
     { 
       name: 'Discord', 
       icon: <FaDiscord />, 
-      url: 'https://discord.gg/raslen11',
+      url: 'https://discord.gg//97kqTp6e',
       ariaLabel: 'Join Discord server'
     },
     { 
       name: 'Email', 
       icon: <FaEnvelope />, 
-      url: 'mailto:raslen@example.com',
+      url: 'mailto:stive@example.com',
       ariaLabel: 'Send email'
     },
   ];
@@ -115,7 +109,7 @@ const Footer = () => {
               transition={{ type: "spring", stiffness: 400, damping: 10 }}
             >
               <h3 className="footer-title">
-                <span className="logo-text">RASLEN11</span>
+                <span className="logo-text">STIVE</span>
               </h3>
               <p className="footer-description">
                 {language === 'en' 
@@ -195,12 +189,32 @@ const Footer = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.4, duration: 0.5 }}
-          whileHover={{ scale: 1.01 }}
         >
           <p>
             {language === 'en' 
-              ? `© ${currentYear} RASLEN11. All rights reserved.`
-              : `© ${currentYear} RASLEN11. Tous droits réservés.`
+              ? `© ${currentYear} Site developed by ` 
+              : `© ${currentYear} Site développé par `
+            }
+            <motion.a
+              href="https://www.instagram.com/raslen.11"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-developer-link"
+              whileHover={{ 
+                color: "var(--accent-color)",
+                scale: 1.05 
+              }}
+              style={{
+                textDecoration: 'none',
+                fontWeight: '600',
+                color: 'var(--text-color)'
+              }}
+            >
+              RASLEN11
+            </motion.a>
+            {language === 'en' 
+              ? '. All rights reserved.'
+              : '. Tous droits réservés.'
             }
           </p>
         </motion.div>

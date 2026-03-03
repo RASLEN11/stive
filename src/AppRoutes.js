@@ -6,7 +6,6 @@ import ProjectsPage from './pages/Project/ProjectsPage';
 import ProjectDetail from './components/Projects/ProjectDetail';
 import BlogPage from './pages/Blog/BlogPage';
 import BlogDetail from './components/Blog/BlogDetail';
-import ContactPage from './pages/Contact/ContactPage';
 import Error from './pages/Error/ErrorPage';
 import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
@@ -24,7 +23,6 @@ const AppRoutes = () => {
           <Route path="/projects/:id" element={<ProjectDetail />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:id" element={<BlogDetail />} />
-          <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </main>
       <Footer />

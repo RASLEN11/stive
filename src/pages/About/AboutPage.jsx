@@ -2,7 +2,7 @@
 import { motion } from 'framer-motion';
 import { useTheme } from '../../styles/theme';
 import { useLanguage } from '../../styles/LanguageContext';
-import profileImage from '../../assets/profile.jpg';
+import profileImage from '../../assets/profile.png';
 import './AboutPage.css';
 
 const AboutPage = () => {
@@ -10,10 +10,7 @@ const AboutPage = () => {
   const { language } = useLanguage();
 
   const skills = [
-    'React', 'JavaScript', 'TypeScript', 'Node.js', 
-    'Express', 'MongoDB', 'HTML/CSS', 'Tailwind CSS',
-    'UI/UX Design', 'Responsive Design', 'REST APIs', 'GraphQL',
-    'Git', 'Docker', 'AWS', 'Firebase'
+    'JavaScript', 'HTML/CSS', 'Git', 'MySQL', 'PHP'
   ];
 
   const translations = {
@@ -22,12 +19,12 @@ const AboutPage = () => {
       fr: "À propos"
     },
     description1: {
-      en: "I'm RASLEN11, a passionate Full Stack Developer with 5+ years of experience building modern web applications. I specialize in the MERN stack and have a strong focus on creating efficient, scalable solutions with intuitive user interfaces.",
-      fr: "Je suis RASLEN11, un développeur Full Stack passionné avec plus de 5 ans d'expérience dans la création d'applications web modernes. Je me spécialise dans la stack MERN et me concentre sur la création de solutions efficaces et évolutives avec des interfaces utilisateur intuitives."
+      en: "I’m a passionate gamer who loves spending time exploring virtual worlds and improving my skills. Gaming isn’t just entertainment for me, it’s a lifestyle and a way to challenge myself.",
+      fr: "Je suis un gamer passionné qui aime passer du temps à explorer des mondes virtuels et à améliorer ses compétences. Le gaming n’est pas seulement un divertissement pour moi, c’est un style de vie et une façon de me challenger."
     },
     description2: {
-      en: "My journey began with Computer Science studies, evolving through various roles where I've delivered high-quality solutions for startups and enterprises alike. I'm committed to continuous learning and staying at the forefront of web technologies.",
-      fr: "Mon parcours a commencé par des études en informatique, évoluant à travers divers rôles où j'ai fourni des solutions de haute qualité pour des startups et des entreprises. Je m'engage à apprendre continuellement et à rester à la pointe des technologies web."
+      en: "Alongside that, I’m currently studying development, working hard to build my knowledge in programming and technology. My goal is to combine my love for gaming with my skills in development and create something unique in the future.",
+      fr: "En parallèle, j’étudie actuellement le développement et je travaille dur pour renforcer mes connaissances en programmation et en technologie. Mon objectif est de combiner ma passion pour le gaming avec mes compétences en développement afin de créer quelque chose d’unique dans le futur."
     },
     skillsTitle: {
       en: "Skills & Technologies",
@@ -39,38 +36,6 @@ const AboutPage = () => {
     }
   };
 
-  const experiences = [
-    {
-      title: {
-        en: "Senior Full Stack Developer",
-        fr: "Développeur Full Stack Senior"
-      },
-      company: "Tech Solutions Inc.",
-      period: {
-        en: "2020 - Present",
-        fr: "2020 - Présent"
-      },
-      description: {
-        en: "Leading development of enterprise web applications using React and Node.js. Implemented CI/CD pipelines and optimized application performance by 40%.",
-        fr: "Direction du développement d'applications web d'entreprise utilisant React et Node.js. Mise en œuvre de pipelines CI/CD et optimisation des performances des applications de 40%."
-      }
-    },
-    {
-      title: {
-        en: "Frontend Developer",
-        fr: "Développeur Frontend"
-      },
-      company: "Digital Creations",
-      period: {
-        en: "2018 - 2020",
-        fr: "2018 - 2020"
-      },
-      description: {
-        en: "Built responsive user interfaces and implemented design systems. Collaborated with UX designers to create accessible and performant components.",
-        fr: "Développement d'interfaces utilisateur réactives et mise en œuvre de systèmes de conception. Collaboration avec les designers UX pour créer des composants accessibles et performants."
-      }
-    }
-  ];
 
   return (
     <section className={`about-section ${theme === 'dark' ? 'theme-dark' : 'theme-light'}`} id="about">
@@ -154,35 +119,6 @@ const AboutPage = () => {
                   className="skill-item"
                 >
                   {skill}
-                </motion.div>
-              ))}
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.6 }}
-            viewport={{ once: true, margin: "0px" }}
-            className="experience-section"
-          >
-            <h3 className="skills-title">{translations.experienceTitle[language]}</h3>
-            <div className="experience-list">
-              {experiences.map((exp, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ y: 20, opacity: 0 }}
-                  whileInView={{ y: 0, opacity: 1 }}
-                  transition={{ duration: 0.5, delay: 0.3 + (index * 0.1) }}
-                  viewport={{ once: true, margin: "0px" }}
-                  className="experience-item"
-                >
-                  <h4 className="experience-title">{exp.title[language]}</h4>
-                  <div className="experience-meta">
-                    <span className="experience-company">{exp.company}</span>
-                    <span className="experience-period">{exp.period[language]}</span>
-                  </div>
-                  <p className="experience-description">{exp.description[language]}</p>
                 </motion.div>
               ))}
             </div>

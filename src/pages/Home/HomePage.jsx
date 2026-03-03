@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useEffect, useState, useMemo } from 'react';
 import { useTheme } from '../../styles/theme';
 import { useLanguage } from '../../styles/LanguageContext';
-import profileImage from '../../assets/profile.jpg';
+import profileImage from '../../assets/profile.png';
 import { FaArrowRight, FaEnvelope } from 'react-icons/fa';
 import './HomePage.css';
 
@@ -18,34 +18,28 @@ const HomePage = () => {
   // Use useMemo to prevent unnecessary recalculations and fix ESLint warnings
   const translations = useMemo(() => ({
     titles: {
-      en: "Hi, I'm RASLEN11",
-      fr: "Bonjour, je suis RASLEN11"
+      en: "Hi, I'm STIVE",
+      fr: "Bonjour, je suis STIVE"
     },
     subtitles: {
       en: [
-        "Full Stack Developer",
         "Front-End Specialist",
-        "Back-End Engineer",
-        "Desktop App Developer",
         "Tech Enthusiast",
         "Gamer"
       ],
       fr: [
-        "Développeur Full Stack",
         "Spécialiste Front-End",
-        "Ingénieur Back-End",
-        "Développeur d'Applications Desktop",
         "Passionné de Technologie",
         "Joueur"
       ]
     },
     description: {
-      en: "I build exceptional digital experiences with modern technologies, focusing on performance, accessibility, and clean code.",
-      fr: "Je crée des expériences numériques exceptionnelles avec des technologies modernes, en me concentrant sur les performances, l'accessibilité et un code propre."
+      en: "I create immersive gaming experiences while building strong foundations in development.",
+      fr: "Je crée des expériences de jeu immersives tout en construisant de solides bases en développement."
     },
     bio: {
-      en: "Passionate about web development with 5+ years of experience creating innovative and high-performance applications. Constantly learning and staying updated with the latest technologies.",
-      fr: "Passionné par le développement web avec plus de 5 ans d'expérience dans la création d'applications innovantes et performantes. Toujours en apprentissage des dernières technologies."
+      en: "Passionate about gaming and software development, I constantly challenge myself to improve my skills, think strategically, and solve problems efficiently. Always learning, always leveling up — both in-game and in code.",
+      fr: "Passionné par les jeux vidéo et le développement logiciel, je me challenge constamment pour améliorer mes compétences, penser de manière stratégique et résoudre les problèmes efficacement. Toujours en apprentissage, toujours en progression — que ce soit en jeu ou en code."
     },
     buttons: {
       viewWork: {

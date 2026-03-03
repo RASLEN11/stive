@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import { useLanguage } from '../../styles/LanguageContext';
-import logo from './Logo_R.png';
+import logo from './Logo_S.png';
 import './Header.css';
 
 const Header = () => {
@@ -85,7 +85,7 @@ const Header = () => {
                   alt="Developer Logo"
                   className="header-logo-icon"
                 />
-                <span className="logo-text">RASLEN11</span>
+                <span className="logo-text">STIVE</span>
               </motion.div>
             </Link>
           </div>
